@@ -23,6 +23,7 @@ A Kubernetes platform built step by step with Terraform, growing toward a produc
 modules/kind-cluster/   reusable cluster module
 environments/dev/       dev environment
 environments/prod/      prod environment
+main.tf                 the original v0.2 single-cluster setup, kept for reference
 ```
 
 ## What was hard
